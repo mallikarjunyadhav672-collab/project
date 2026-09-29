@@ -52,7 +52,8 @@ h2{ font-size: 40px;
     align-items: center;
     justify-content: space-between;
     padding: 20px 80px;
-    background-color: rgb(230, 234, 237);
+    background-color: rgb(230, 234, 237); 
+    
     box-shadow: 0 5px 15px rgb(219, 219, 215);
     position: sticky;
     z-index: 1000;
